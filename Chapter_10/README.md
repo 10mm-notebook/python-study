@@ -6,21 +6,22 @@
 책에서 배운 금융감독원 FSS API 사용법과 수업시간에 배운 GitHub Actions + crontab을 응용하여 만든 미니프로젝트입니다.
 
 <!-- START_JOBS -->
-## 📅 금융권 채용 공고 (최근 업데이트: 2026-12-14 21:36:10)
+## 📅 금융권 채용 공고 (최근 업데이트: 2026-12-21 13:05:59)
 
 ### 🚀 진행 중인 공고
 
 | 기관명 | 제목 | 마감일 | 링크 |
 |---|---|---|---|
+| 한국투자신탁운용 | 국내투자지원부 경력직원 채용&#40;~12/31&#41; | 2026-12-31 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | 한국투자신탁운용 | 상품개발부 경력직원 채용공고&#40;~12/27&#41; | 2026-12-27 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | IBK기업은행 | IBK기업은행 준정규직 경비&#40;시설관리&#41; 채용 | 2026-12-21 | [바로가기](https://www.ibk.co.kr/engage/recruitDetailEngage.ibk?pageId=IR04020100&srno=151811) |
-| 키움캐피탈 | 리스크관리 경력직 정규직 채용 | 2026-12-20 | [바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50501108?Oem_Code=C1&positionId=0SF90TJVYQDFT) |
-| 한국투자신탁운용 | ETF디지털마케팅부 경력직원 채용공고&#40;~12/20&#41; | 2026-12-20 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 
 ### ✅ 최근 마감된 공고 (90일 이내)
 
 | 기관명 | 제목 | 마감일 | 링크 |
 |---|---|---|---|
+| 키움캐피탈 | 리스크관리 경력직 정규직 채용 | 2026-12-20 | [바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50501108?Oem_Code=C1&positionId=0SF90TJVYQDFT) |
+| 한국투자신탁운용 | ETF디지털마케팅부 경력직원 채용공고&#40;~12/20&#41; | 2026-12-20 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | 한국투자신탁운용 | 상품전략부 경력직원 채용공고&#40;~12/13&#41; | 2026-12-13 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | 로버스트자산운용 | [로버스트자산운용] 글로벌매크로팀&#40;중국시장&#41; 인턴 채용 | 2026-12-09 | [바로가기](http://robust.co.kr/) |
 | 한국투자신탁운용 | 인프라/보안 경력직원 채용공고&#40;~12/06&#41; | 2026-12-06 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
@@ -29,8 +30,8 @@
 | 중소기업은행 | 체험형 인턴 채용 | 2026-11-16 | [바로가기](https://ibk.incruit.com) |
 | 한국투자신탁운용 | 해외투자운용부 경력직원 채용공고&#40;~11/15&#41; | 2026-11-15 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | 로버스트자산운용&#40;주&#41; | [로버스트자산운용] 2026년 하반기 정규직 신입 채용 | 2026-10-28 | [바로가기](http://robust.co.kr/) |
-| 한국투자신탁운용 | 상품전략부 경력직원 채용공고&#40;~10/18&#41; | 2026-10-18 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | 한국투자신탁운용 | 해외투자전략부 경력직원 채용공고&#40;~10/18&#41; | 2026-10-18 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
+| 한국투자신탁운용 | 상품전략부 경력직원 채용공고&#40;~10/18&#41; | 2026-10-18 | [바로가기](https://kim.koreainvestment.com/recruit/recruit2) |
 | 삼호저축은행 | 신입.경력 직원 채용 | 2026-10-17 | [바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50179042?Oem_Code=C1) |
 | 삼호저축은행 | 신입.경력 직원 채용 | 2026-10-14 | [바로가기](https://www.jobkorea.co.kr/Recruit/GI_Read/50117621?Oem_Code=C1) |
 | 산은캐피탈 | [산은캐피탈] 2026년 하반기 신입직원 채용 | 2026-10-12 | [바로가기](http://www.kdbc.co.kr/recruitPublic) |
